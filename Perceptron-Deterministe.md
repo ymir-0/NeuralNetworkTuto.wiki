@@ -4,4 +4,5 @@ Les sources sont diponibles ici : [0_binary_deterministic](https://github.com/ym
 * input : la dossier qui contient les données d'entrainement et de test
 ## Présentation et principe
 Il s'agit d'un type réseau de neurone assez simple.
-Ici, il servira à reconnaitre les chiffre de 0 à 9
+Ici, il servira à reconnaitre les chiffre de 0 à 9.
+![test](https://photos.google.com/photo/AF1QipOEhrcO8MWQZo4cYU6qpy5lOMMHA4fKBbu3S4BB)
