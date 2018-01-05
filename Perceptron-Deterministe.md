@@ -39,3 +39,8 @@ Plus ce poids est fort, plus la valeurs transmise au neurone 'chiffre' sera éle
 Il s'agit d'une liste de neurone, chacun correspondant à un chiffre de 0 à 9.
 On appelle donc 'Cn' le neurone correspondant au **C**hiffre **n** (donc on va de C0 0 C9).
 Ces neurones sont strictement binaires, c'est à dire qu'il valent 0 avant un certain seuil puis 1 dès que le seuil est atteint. Ce seuil est ajusté petit à petit au court de l'entrainement. Pour chaque chiffre, son seuil associé lui est propre et est différent de celui des autres chiffres. Ainsi, on peut noté 'Sn' le **S**euil du chiffre n. Par exemple, si une une image correspondant au chiffre 2 en entrée, alors en sortie on veut C2=1 (et tout les autres Cn à 0).
+### Exemple de calcul
+Pour reconnaitre le chiffre, le perceptron effectue les étapes suivantes :
+1. On présente l'entrée à la rétine
+1.1. On prend l'image noir & blanc que l'on transforme en binaires (noir=1 et blanc=0)
+1.2. On lit l'image de gauche 
