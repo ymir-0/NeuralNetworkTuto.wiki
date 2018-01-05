@@ -19,5 +19,5 @@ Du coup, pour remplir la rétine :
 * * Pour finir, on parcours l'image de gauche à droite et de haut en bas.
 Chaque pixel remplira une case de la rétine.
 * Sortie : Il s'agit d'une liste de neurone, chacun correspondant à un chiffre de 0 à 9.
-On appelle donc 'Cn' le **C**hiffre **n** (donc on va de C0 0 C9).
-Ces neurones sont strictement binaires, c'est à dire qu'il valent 0 avant un certain seuil puis 1 dès que le seuil est atteint. Ce seuil dépend des liaisons avec l'entrée et est ajusté petit à petit au court de l'entrainement. Pour chaque chiffre, son seuil associé lui est propre et est différent de celui des autres chiffres. Ainsi, on peut noté 'Sn' le **S**euil du chiffre n.
+On appelle donc 'Cn' le neurone correspondant au **C**hiffre **n** (donc on va de C0 0 C9).
+Ces neurones sont strictement binaires, c'est à dire qu'il valent 0 avant un certain seuil puis 1 dès que le seuil est atteint. Ce seuil dépend des liaisons (expliqués plus bas) avec l'entrée et est ajusté petit à petit au court de l'entrainement. Pour chaque chiffre, son seuil associé lui est propre et est différent de celui des autres chiffres. Ainsi, on peut noté 'Sn' le **S**euil du chiffre n. Par exemple, si une une image correspondant au chifrre 2 en entrée, alors en sortie on veut C2=1 (et tout les autres Cn à 0).
