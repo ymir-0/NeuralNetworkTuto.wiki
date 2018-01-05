@@ -8,5 +8,5 @@ Ici, il servira à reconnaitre les chiffre de 0 à 9.
 ![architecture perceptron](https://image.ibb.co/moPJ7G/architecture_perceptron.png)
 * entrée : il s'agit de l'équivalent d'une rétine.
 Elle est constituée 'une liste de cellules, chacune correspondra à un pixel de l'image.
-On appel donc 'Rn' une cellule de la **R**étine correspondant au **n**-ième pixel de l'image.
+On appelle donc 'Rn' une cellule de la **R**étine correspondant au **n**-ième pixel de l'image.
 * sortie : 
