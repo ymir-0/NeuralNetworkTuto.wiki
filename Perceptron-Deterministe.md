@@ -24,13 +24,6 @@ Du coup, pour remplir la rétine :
 * * Ensuite, on transforme l'image en binaire 0=blanc et 1=noir.
 * * Pour finir, on parcours l'image de gauche à droite et de haut en bas.
 Chaque pixel remplira une case de la rétine.
-* Sortie : 
-
-![fonctionnement sortie](https://image.ibb.co/cpiGSG/fonctionnement_sortie.png)
-
-Il s'agit d'une liste de neurone, chacun correspondant à un chiffre de 0 à 9.
-On appelle donc 'Cn' le neurone correspondant au **C**hiffre **n** (donc on va de C0 0 C9).
-Ces neurones sont strictement binaires, c'est à dire qu'il valent 0 avant un certain seuil puis 1 dès que le seuil est atteint. Ce seuil dépend des liaisons (expliqués plus bas) avec l'entrée et est ajusté petit à petit au court de l'entrainement. Pour chaque chiffre, son seuil associé lui est propre et est différent de celui des autres chiffres. Ainsi, on peut noté 'Sn' le **S**euil du chiffre n. Par exemple, si une une image correspondant au chiffre 2 en entrée, alors en sortie on veut C2=1 (et tout les autres Cn à 0).
 * Liaisons : 
 
 ![fonctionnement liaisons](https://image.ibb.co/nxW37G/fonctionnement_liaisons.png)
@@ -39,3 +32,10 @@ Elles connectent chaque cellule de la rétine (entrée) à chaque chiffre (sorti
 Ce sont donc les équivalents des synapses dans un système nerveux biologique.
 Tous comme certaines synapses sont plus importantes que d'autres, on associe à chaque liaisons une poids.
 Plus ce poids est fort, plus la valeurs transmise au neurone 'chiffre' sera élevée et donc plus on sera proche du seuil qui active le neurone (donc le faire passer de 0 à 1).
+* Sortie : 
+
+![fonctionnement sortie](https://image.ibb.co/cpiGSG/fonctionnement_sortie.png)
+
+Il s'agit d'une liste de neurone, chacun correspondant à un chiffre de 0 à 9.
+On appelle donc 'Cn' le neurone correspondant au **C**hiffre **n** (donc on va de C0 0 C9).
+Ces neurones sont strictement binaires, c'est à dire qu'il valent 0 avant un certain seuil puis 1 dès que le seuil est atteint. Ce seuil est ajusté petit à petit au court de l'entrainement. Pour chaque chiffre, son seuil associé lui est propre et est différent de celui des autres chiffres. Ainsi, on peut noté 'Sn' le **S**euil du chiffre n. Par exemple, si une une image correspondant au chiffre 2 en entrée, alors en sortie on veut C2=1 (et tout les autres Cn à 0).
