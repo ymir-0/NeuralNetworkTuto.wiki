@@ -5,6 +5,7 @@ Les sources sont diponibles ici : [0_binary_deterministic](https://github.com/ym
 ## Présentation et principe
 ### Architecture
 ![architecture perceptron](https://image.ibb.co/moPJ7G/architecture_perceptron.png)
+
 Il s'agit d'un type réseau de neurone assez simple.
 Ce réseau contient uniquement 2 couches : entée et sortie (pas de couche intermédiaire).
 Tous les éléments d'entée sont reliés à tous les éléments de sortie.
