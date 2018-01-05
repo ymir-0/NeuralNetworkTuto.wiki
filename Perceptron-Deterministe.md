@@ -44,4 +44,6 @@ Pour reconnaitre le chiffre, le perceptron effectue les étapes suivantes :
 1. On présente l'entrée à la rétine (voir le chapitre sur l'entrée)
 1. 1. On prend l'image noir & blanc que l'on transforme en binaires (noir=1 et blanc=0)
 1. 2. On lit l'image de gauche à droite et de haut en bas. Chaque pixel sera placé dans une cellule de la rétine. La n-ième cellule retine est notée Rn et vaut donc 0 ou 1
-2. Liaison des entrée
+2. Liaison des entrées : pour chaque chiffre
+2. 1. On recupère les liaisons (et donc les poids P) vers chaque cellules 'n' de la rétine R que l'on somme. On enregistre le résultat dans EN
+3. On calcul la sortie : le neurone ne sera actif que si EN est au oins égale au seuil SN.
