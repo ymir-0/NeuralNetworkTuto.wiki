@@ -3,12 +3,13 @@ Les sources sont diponibles ici : [0_binary_deterministic](https://github.com/ym
 * 0_binary_deterministic.py : le script qui instancie le réseau, calcul les statistiques et exécute les tests
 * input : le dossier qui contient les données d'entrainement et de test
 ## Présentation et principe
+### Architecture
 ![architecture perceptron](https://image.ibb.co/moPJ7G/architecture_perceptron.png)
 Il s'agit d'un type réseau de neurone assez simple.
 Ce réseau contient uniquement 2 couches : entée et sortie (pas de couche intermédiaire).
 Tous les éléments d'entée sont reliés à tous les éléments de sortie.
 Ici, il servira à reconnaitre les chiffre de 0 à 9.
-* Entrée : Il s'agit ici de l'équivalent d'une rétine sur laquelle on va imrimer l'image du chiffre à reconnaitre.
+* Entrée : Il s'agit ici de l'équivalent d'une rétine sur laquelle on va imprimer l'image du chiffre à reconnaitre.
 Elle est constituée 'une liste de cellules, chacune correspondra à un pixel de l'image.
 On appelle donc 'Rn' une cellule de la **R**étine correspondant au **n**-ième pixel de l'image.
 Les images utilisées ici sont en noir & blanc et ont une taille de 6 pixels en ligne et 5 en colonne (donc 30 pixels).
@@ -21,3 +22,7 @@ Chaque pixel remplira une case de la rétine.
 * Sortie : Il s'agit d'une liste de neurone, chacun correspondant à un chiffre de 0 à 9.
 On appelle donc 'Cn' le neurone correspondant au **C**hiffre **n** (donc on va de C0 0 C9).
 Ces neurones sont strictement binaires, c'est à dire qu'il valent 0 avant un certain seuil puis 1 dès que le seuil est atteint. Ce seuil dépend des liaisons (expliqués plus bas) avec l'entrée et est ajusté petit à petit au court de l'entrainement. Pour chaque chiffre, son seuil associé lui est propre et est différent de celui des autres chiffres. Ainsi, on peut noté 'Sn' le **S**euil du chiffre n. Par exemple, si une une image correspondant au chiffre 2 en entrée, alors en sortie on veut C2=1 (et tout les autres Cn à 0).
+* Liaisons : Elles connectent chaque cellule de la rétine (entrée) à chaque chiffre (sortie).
+Ce sont donc les équivalents des synapses dans un système nerveux biologique.
+Tous comme certaines synapses sont plus importantes que d'autres, on associe à chaque liaisons une poids.
+Plus ce poids est fort, plus la valeurs transmise au neurone 'chiffre' sera élevée et donc plus on sera proche du seuil qui active le neurone (donc le faire passer de 0 à 1).
