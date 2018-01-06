@@ -50,3 +50,25 @@ Pour reconnaitre un chiffre, le perceptron effectue les étapes suivantes :
 2. Liaison des entrées : pour chaque chiffre
 2. 1. On recupère les liaisons (et donc les poids P) vers chaque cellules 'n' de la rétine R que l'on somme. On enregistre le résultat dans EN
 3. On calcul la sortie : le neurone ne sera actif que si EN est au moins égale au seuil SN.
+### Entrainement
+Pour que le réseau de neurones puisse apprendre à associer chaque image à un chiffre, il faut l'entrainer.
+L'algorithme utilisé est celui de [Widrow-Hoff](https://www.cs.princeton.edu/courses/archive/spring13/cos511/scribe_notes/0411.pdf). On peut le résumer comme ceci : 
+1. Initialiser le réseau en prenant des valeurs aléatoires pour les poids et les seuils.
+2. Mélanger aléatoirement l'ensemble des chiffres. Par exemple : 5;3;2;9;4;8;0;7;6;1
+3. Récupérer les réponses du réseau. Par exemple : 7;8;6;4;9;2;5;1;0;3
+4. Si le réseau se trompe au moins une fois : 
+4. 1. Pour chaque erreur, on réajuste les poids et les seuils
+4. 2. On revient à l'étape 2
+5. On s’arrête car le réseau est entrainé
+Une fois l'entrainement fini, on peut afficher l'évolution de l'apprentissage
+(à chaque séquence aléatoire de chiffres, on compte les erreurs).
+
+![évolution apprentissage](https://image.ibb.co/nzgHmb/training_Evolution.png)
+
+On remarque que : 
+* Au départ, le réseau ne connait aucun chiffre (10 erreur au tour 0)
+* Le système à globalement tendance à apprendre de manière continue.
+Il faut ici 7 tours pour apprendre les chiffre.
+On reste en général en dessous de 20 tours : 
+l'initialisation étant aléatoire, on peut parfois avec plus de chance que d'autres.
+* Toutefois, il se peut que parfois le réseau régresse un peu dans l'apprentissage. Par exemple, ici, entre les tours 4 et 5 on passe de 2 erreurs à 3.
