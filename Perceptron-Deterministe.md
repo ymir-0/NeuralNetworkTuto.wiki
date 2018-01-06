@@ -72,3 +72,21 @@ Il faut ici 7 tours pour apprendre les chiffre.
 On reste en général en dessous de 20 tours : 
 l'initialisation étant aléatoire, on peut parfois avec plus de chance que d'autres.
 * Toutefois, il se peut que parfois le réseau régresse un peu dans l'apprentissage. Par exemple, ici, entre les tours 4 et 5 on passe de 2 erreurs à 3.
+
+On peut aussi essayer de voir une tendance sur le répartition des poids.
+
+![répartition des poids pour le chiffre 5](https://image.ibb.co/hkpRwb/digit_5.png)
+
+On prend ici le chiffre 5 et pour chaque pixel (1 en vert et 0 en bleu) et le place à une hauteur qui correspond à son poids.
+On remarque que les poids des pixels '1' sont en général positifs et pour négatifs '0'.
+
+![répartition des poids pour le chiffre 6](https://image.ibb.co/kxxDbb/digit_6.png)
+
+Pour le chiffre 6, on vois aussi la même tendance.
+
+![répartition des poids pour tous les chiffres](https://image.ibb.co/csO89w/digit_ALL.png)
+
+La tendance n'est parfois pas aussi net pour certains chiffres, mais si on regroupe tous les poids pour tous les chiffres sur un même graphe, la tendance devient évidente.
+On remarque une certaine symétrie dans la répartition : 
+* Pour les bits '1', la majorité des poids se trouve entre 0 et 0.2 avec quelques piques au dessus.
+* Pour les bits '0', la majorité des poids se trouve entre 0 et -0.2 avec quelques piques au dessous.
