@@ -90,3 +90,24 @@ La tendance n'est parfois pas aussi net pour certains chiffres, mais si on regro
 On remarque une certaine symétrie dans la répartition : 
 * Pour les bits '1', la majorité des poids se trouve entre 0 et 0.2 avec quelques piques au dessus.
 * Pour les bits '0', la majorité des poids se trouve entre 0 et -0.2 avec quelques piques au dessous.
+
+Cela peut se comprendre facilement : 
+* Les pixels '1' représentent la présence d'une 'tache' que le 'cerveau' interprétera.
+Donc cette présence nous rapprochera d'un chiffre (alors qu'une absence nous en éloignerai). 
+* Les pixels '0' représentent l’absence d'une 'tache' que le 'cerveau' n'interprétera pas.
+Donc cette absence ne nous induira pas en erreur (alors qu'une présence le ferai). 
+## Limites
+Ce réseau présente des avantages : 
+* Simple à mettre en œuvre : il n'y a que 2 couches.
+* Apprentissage relativement rapide.
+* Les chiffres mémorisé seront toujours reconnus.
+
+Mais il y a aussi des limites.
+En effet une image légèrement différente ne sera probablement pas reconnue.
+
+![images non apprises](https://image.ibb.co/eCZqpw/images_non_apprises.jpg)
+
+Ici, on vois dans l'ordre : 
+* Une image qui pour nous pourrais être un 3 ou un 9 n'est reconnue par le réseau que comme un 3
+* Ce pour nous est un 2 n'est pas reconnu
+* Par contre le 7 est reconnu
