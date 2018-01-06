@@ -1,9 +1,8 @@
-# Perceptron Binaire Déterministe
 Les sources sont disponibles ici : [0_binary_deterministic](https://github.com/ymir-0/NeuralNetworkTuto/tree/master/neuralnetworktuto/1_perceptron/0_binary_deterministic)
 * 0_binary_deterministic.py : le script qui instancie le réseau, calcul les statistiques et exécute les tests
 * input : le dossier qui contient les données d'entrainement et de test
-## Présentation et principe
-### Architecture
+# Présentation et principe
+## Architecture
 ![architecture perceptron](https://image.ibb.co/dwmQMb/architecture_perceptron.png)
 
 Il s'agit d'un type réseau de neurone assez simple.
@@ -39,7 +38,7 @@ Plus ce poids est fort, plus la valeurs transmise au neurone 'chiffre' sera éle
 Il s'agit d'une liste de neurone, chacun correspondant à un chiffre de 0 à 9.
 On appelle donc 'Cn' le neurone correspondant au **C**hiffre **n** (donc on va de C0 0 C9).
 Ces neurones sont strictement binaires, c'est à dire qu'il valent 0 avant un certain seuil puis 1 dès que le seuil est atteint. Ce seuil est ajusté petit à petit au court de l'entrainement. Pour chaque chiffre, son seuil associé lui est propre et est différent de celui des autres chiffres. Ainsi, on peut noté 'Sn' le **S**euil du chiffre n. Par exemple, si une une image correspondant au chiffre 2 en entrée, alors en sortie on veut C2=1 (et tout les autres Cn à 0).
-### Exemple de calcul
+## Exemple de calcul
 Pour reconnaitre un chiffre, le perceptron effectue les étapes suivantes :
 
 ![exemple calcul](https://image.ibb.co/fdFxjw/calcul.png)
@@ -50,7 +49,7 @@ Pour reconnaitre un chiffre, le perceptron effectue les étapes suivantes :
 2. Liaison des entrées : pour chaque chiffre
 2. 1. On recupère les liaisons (et donc les poids P) vers chaque cellules 'n' de la rétine R que l'on somme. On enregistre le résultat dans EN
 3. On calcul la sortie : le neurone ne sera actif que si EN est au moins égale au seuil SN.
-### Entrainement
+## Entrainement
 Pour que le réseau de neurones puisse apprendre à associer chaque image à un chiffre, il faut l'entrainer.
 L'algorithme utilisé est celui de [Widrow-Hoff](https://www.cs.princeton.edu/courses/archive/spring13/cos511/scribe_notes/0411.pdf). On peut le résumer comme ceci : 
 1. Initialiser le réseau en prenant des valeurs aléatoires pour les poids et les seuils.
@@ -96,7 +95,7 @@ Cela peut se comprendre facilement :
 Donc cette présence nous rapprochera d'un chiffre (alors qu'une absence nous en éloignerai). 
 * Les pixels '0' représentent l’absence d'une 'tache' que le 'cerveau' n'interprétera pas.
 Donc cette absence ne nous induira pas en erreur (alors qu'une présence le ferai). 
-## Limites
+# Limites
 Ce réseau présente des avantages : 
 * Simple à mettre en œuvre : il n'y a que 2 couches.
 * Apprentissage relativement rapide.
