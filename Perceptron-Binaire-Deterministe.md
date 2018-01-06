@@ -1,5 +1,5 @@
-# Perceptron Binaire Deterministe
-Les sources sont diponibles ici : [0_binary_deterministic](https://github.com/ymir-0/NeuralNetworkTuto/tree/master/neuralnetworktuto/1_perceptron/0_binary_deterministic)
+# Perceptron Binaire Déterministe
+Les sources sont disponibles ici : [0_binary_deterministic](https://github.com/ymir-0/NeuralNetworkTuto/tree/master/neuralnetworktuto/1_perceptron/0_binary_deterministic)
 * 0_binary_deterministic.py : le script qui instancie le réseau, calcul les statistiques et exécute les tests
 * input : le dossier qui contient les données d'entrainement et de test
 ## Présentation et principe
