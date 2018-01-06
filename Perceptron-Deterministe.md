@@ -15,7 +15,7 @@ Ici, il servira à reconnaitre les chiffre de 0 à 9.
 ![fonctionnement entrée](https://image.ibb.co/kXsAnG/fonctionnement_entr_e.png)
 
 Il s'agit ici de l'équivalent d'une rétine sur laquelle on va imprimer l'image du chiffre à reconnaitre.
-Elle est constituée 'une liste de cellules, chacune correspondra à un pixel de l'image.
+Elle est constituée d'une liste de cellules, chacune correspondra à un pixel de l'image.
 On appelle donc 'Rn' une cellule de la **R**étine correspondant au **n**-ième pixel de l'image.
 Les images utilisées ici sont en noir & blanc et ont une taille de 6 pixels en ligne et 5 en colonne (donc 30 pixels).
 La rétine contient donc aussi 30 cellules (de R0 à R29).
@@ -49,4 +49,4 @@ Pour reconnaitre un chiffre, le perceptron effectue les étapes suivantes :
 1. 2. On lit l'image de gauche à droite et de haut en bas. Chaque pixel sera placé dans une cellule de la rétine. La n-ième cellule retine est notée Rn et vaut donc 0 ou 1
 2. Liaison des entrées : pour chaque chiffre
 2. 1. On recupère les liaisons (et donc les poids P) vers chaque cellules 'n' de la rétine R que l'on somme. On enregistre le résultat dans EN
-3. On calcul la sortie : le neurone ne sera actif que si EN est au oins égale au seuil SN.
+3. On calcul la sortie : le neurone ne sera actif que si EN est au moins égale au seuil SN.
