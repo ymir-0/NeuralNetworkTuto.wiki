@@ -109,5 +109,5 @@ En effet une image légèrement différente ne sera probablement pas reconnue.
 
 Ici, on vois dans l'ordre : 
 * Une image qui pour nous pourrais être un 3 ou un 9 n'est reconnue par le réseau que comme un 3
-* Ce pour nous est un 2 n'est pas reconnu
+* Ce qui pour nous est un 2 n'est pas reconnu
 * Par contre le 7 est reconnu
