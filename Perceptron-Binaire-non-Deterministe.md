@@ -1,7 +1,7 @@
 # Evolution par rapport au 'Perceptron Binaire Déterministe'
 Le perceptron précédent avait une fonction d'activation brutale : on passait d'un coup de 0 à 1 une fois le seuil atteint.
 
-![#desc](https://image.ibb.co/...png)
+![activation binaire](https://commons.wikimedia.org/wiki/File:Dirac_distribution_CDF.svg?uselang=fr)
 
 Cela assurait d’être cohérent avec les images apprises à l'entrainement mais ne laisser pas beaucoup de marge pour interpréter interpréter une image légèrement différente.
 
