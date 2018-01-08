@@ -1,12 +1,12 @@
 # Evolution par rapport au 'Perceptron Binaire Déterministe'
 Le perceptron précédent avait une fonction d'activation brutale : on passait d'un coup de 0 à 1 une fois le seuil atteint.
 
-![activation binaire](https://commons.wikimedia.org/wiki/File:Dirac_distribution_CDF.svg?uselang=fr)
+![activation binaire](https://upload.wikimedia.org/wikipedia/commons/d/d9/Dirac_distribution_CDF.svg)
 
 Cela assurait d’être cohérent avec les images apprises à l'entrainement mais ne laisser pas beaucoup de marge pour interpréter interpréter une image légèrement différente.
 
 Une des alternatives est de remplacer le saut brutal par un changement continu
-La fonction la plus utilisée est la sigmoïde ([#desc](#link) et [#desc](#link)), mais il en existe d'autres ([#desc](#link) et [#desc](#link)).
+La fonction la plus utilisée est la sigmoïde ([Sigmoïde (mathématiques)](https://fr.wikipedia.org/wiki/Sigmo%C3%AFde_(math%C3%A9matiques)) et [Sigmoid function](https://en.wikipedia.org/wiki/Sigmoid_function)), mais il en existe d'autres ([Fonction d'activation](https://fr.wikipedia.org/wiki/Fonction_d%27activation) et [Activation function](https://en.wikipedia.org/wiki/Activation_function)).
 
 ![#desc](https://image.ibb.co/...png)
 
