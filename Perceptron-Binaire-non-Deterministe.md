@@ -8,14 +8,14 @@ Cela assurait d’être cohérent avec les images apprises à l'entrainement mai
 Une des alternatives est de remplacer le saut brutal par un changement continu
 La fonction la plus utilisée est la sigmoïde ([Sigmoïde (mathématiques)](https://fr.wikipedia.org/wiki/Sigmo%C3%AFde_(math%C3%A9matiques)) et [Sigmoid function](https://en.wikipedia.org/wiki/Sigmoid_function)), mais il en existe d'autres ([Fonction d'activation](https://fr.wikipedia.org/wiki/Fonction_d%27activation) et [Activation function](https://en.wikipedia.org/wiki/Activation_function)).
 
-![#desc](https://image.ibb.co/...png)
+![probabilité sigmoïde](https://image.ibb.co/m3GHNR/simo_de_proba.png)
 
 Le principe est le suivant : 
 * Sur l'abscisse, on garde la somme des poids 'En'.
 * Par contre l'ordonnée donne une probabilité 'p' d'activer le neurone.
 Le réseau va choisir un nombre aléatoire 'a' et activer le neurone si a ≤ p.
 
-![#desc](https://image.ibb.co/...png)
+![zones probabilité](https://image.ibb.co/kXd8U6/simo_de_zones.png)
 
 On remarque alors logiquement 3 cas possibles, dépendant des valeurs de 'En' :
 1. 'En' est faible donc on se retrouve sur la partie gauche du graphe. Il y a eu peu de neurones déterminants activés, donc la probabilité d'activation est faible
