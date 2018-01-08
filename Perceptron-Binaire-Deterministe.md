@@ -3,6 +3,7 @@ Les sources sont disponibles ici : [0_binary_deterministic](https://github.com/y
 * input : le dossier qui contient les données d'entrainement et de test
 # Présentation et principe
 ## Architecture
+
 ![architecture perceptron](https://image.ibb.co/dwmQMb/architecture_perceptron.png)
 
 Il s'agit d'un type réseau de neurone assez simple.
