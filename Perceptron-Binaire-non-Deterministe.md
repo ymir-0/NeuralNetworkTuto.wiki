@@ -24,7 +24,7 @@ On remarque alors logiquement 3 cas possibles, dépendant des valeurs de 'En' :
 
 L’inflexion de la courbe peut-être ajustée : 
 
-![#desc](https://image.ibb.co/...png)
+![sigmoïde évolution](https://image.ibb.co/eijPmm/sigmo_de_evolution.gif)
 
 * Plus elle est forte, plus on se rapproche du modèle binaire précédent (avec donc les mêmes avantages et inconvénients).
 * A l'inverse, plus elle faible, plus on aura de souplesse pour reconnaitre une image non passée à l'entrainement. Mais à l'inverse, on aura une chance de passer à côté d'une image apprise. Si on pousse le cas à l’extrême, c'est à dire pas d’inflexion, on obtient une droite qui reste à l'horizontal à une hauteur de 1/2. Cela veut dire que qu'elle que soit l'image fournie (apprise ou non), elle aura 1/2 chance d'activer le neurone. Ce comportement est bien sur incohérent et à éviter.
