@@ -62,7 +62,7 @@ Pour cela, on applique la méthode suivante :
 1. 1. 1. Exécuter autant de test que voulu (ici 1000 test)
 1. 1. 1. 1. Intervertir un nombre NP de pixels au hasard.
 
-![exemple d'intervertion de pixels](https://image.ibb.co/eijPmm/#2.1.gif)
+![exemple d'intervertion de pixels](https://image.ibb.co/cxcQcR/Exemple_Intervertion_Pixels.jpg)
 
 1. 1. 1. 2. essayer d'activer le neurone courant.
 S'il ne s'active pas, on compte 1 erreur.
