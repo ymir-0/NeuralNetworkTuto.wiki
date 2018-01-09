@@ -43,13 +43,13 @@ Dans le code implémenté, ce facteur est calculé de façon à ce que le taux d
 
 On peut donc, pour chacun des 10 neurones, afficher son seuil et son incertitude.
 
-![poids et incertitude des neurones](https://image.ibb.co/eijPmm/#1.gif)
+![poids et incertitude des neurones](https://image.ibb.co/fkVE46/thresholds_Uncertainties_Repartition.png)
 
 Il ne semble pas y avoir de corrélation entre ces 2 données.
 
 Pour en être sur on peut on peut tracer l'évolution de l'incertitude (ordonnée) en fonction du seuil (abscisse) : 
 
-![incertitude en fonction du poids](https://image.ibb.co/eijPmm/#2.gif)
+![incertitude en fonction du poids](https://image.ibb.co/gwiCrm/threshold_Uncertainty_Correlation.png)
 
 Mais m^me dans ce cas, aucune corrélation de se dégage en les 2 paramètres.
 
@@ -71,38 +71,38 @@ Une fois tout ces tests faits, on peut, pour chaque pixels, tracer le nombre d'e
 On remarque alors 4 tendances, en probabilité d'apparition : 
 1. Évolution "amortie"
 
-![évolution amortie](https://image.ibb.co/eijPmm/#3.gif)
+![évolution amortie](https://image.ibb.co/euV3xR/error_Evolution_Armortized_Digit_5.png)
 
 Le nombre d'erreur augmente vite au début (peu de pixels intervertis) et se tasse très vite au taux d'erreur maximal.
 Cela n'est pas la meilleure évolution souhaitée : la fiabilité du neurone baisse vite, m^me si peu de pixels changent.
 2. Évolution "logistique"
 
-![évolution logistique](https://image.ibb.co/eijPmm/#4.gif)
+![évolution logistique](https://image.ibb.co/nw3Z46/error_Evolution_Logistic_Digit_4.png)
 
 Au départ, pour un faible nombre de pixels intervertis, l'erreur augmente peu. Par contre, à partir d'un certains seuil, on retrouve l'évolution amortie.
 Ce type de courbe est le meilleur car le plus proche du comportement naturel souhaité.
 3. Évolution (quasi-)"linéaire"
 
-![évolution quasi-linéaire](https://image.ibb.co/eijPmm/#5.gif)
+![évolution quasi-linéaire](https://image.ibb.co/jDAQBm/error_Evolution_Linear_Digit_9.png)
 
 Ici, l'erreur évolue proportionnellement au nombre de pixels intervertis.
 Ce type de courbe est aussi un bon exemple de comportement naturellement attendu.
 4. Stagnation
 
-![stagnation](https://image.ibb.co/eijPmm/#6.gif)
+![évolution erreur globale](https://image.ibb.co/btF3xR/error_Evolution_Stagnation_Digit_8.png)
 
 Ici, l'erreur se stabilise vers 50% des qu'un faible nombre de neurones est modifié.
 C'est le pire cas possible car alors n'importe quelle image pourrait être vue comme valide, peu importe ce qu'elle contient.
 
 On peut aussi regrouper l'évolution des erreurs de tous les chiffres sur un même graphe.
 
-![évolution erreur globale](https://image.ibb.co/eijPmm/#7.gif)
+![évolution erreur globale](https://image.ibb.co/cbO1j6/error_Evolution_Digit_All_0_1.png)
 
 On remarque que chaque neurone a son propre comportement qui ne dépend pas de celui des autres.
 
 On peut partir d'un seuil d'erreur initial plus élevé (ici ~40%)
 
-![évolution erreur importante](https://image.ibb.co/eijPmm/#8.gif)
+![évolution erreur importante](https://image.ibb.co/mWHSP6/error_Evolution_Digit_All_37.png)
 
 On remarque alors que l'erreur augmente plus faiblement avec les pixels intervertis.
 Mais cela n'a pas d’intérêt puisque le taux de reconnaissance reste faible.
