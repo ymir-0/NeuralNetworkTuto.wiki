@@ -30,3 +30,4 @@ L’inflexion de la courbe peut-être ajustée :
 * A l'inverse, plus elle faible, plus on aura de souplesse pour reconnaitre une image non passée à l'entrainement. Mais à l'inverse, on aura une chance de passer à côté d'une image apprise. Si on pousse le cas à l’extrême, c'est à dire pas d’inflexion, on obtient une droite qui reste à l'horizontal à une hauteur de 1/2. Cela veut dire que qu'elle que soit l'image fournie (apprise ou non), elle aura 1/2 chance d'activer le neurone. Ce comportement est bien sur incohérent et à éviter.
 
 La difficulté consiste donc à trouver une inflexion moyenne qui permet à la fois de rester cohérent sur les images d'entrainement mais aussi de garder une souplesse sur les cas non conformes.
+# Evolution par rapport au 'Perceptron Binaire Déterministe'
