@@ -1,3 +1,6 @@
+Les sources sont disponibles ici : [0_binary_deterministic](https://github.com/ymir-0/NeuralNetworkTuto/tree/master/neuralnetworktuto/1_perceptron/1_binary_no_deterministic)
+* 1_binary_no_deterministic.py : le script qui instancie le réseau, calcul les statistiques et exécute les tests
+* input : le dossier qui contient les données d'entrainement
 # Evolution par rapport au 'Perceptron Binaire Déterministe'
 Le perceptron précédent avait une fonction d'activation brutale : on passait d'un coup de 0 à 1 une fois le seuil atteint.
 
