@@ -75,18 +75,21 @@ On remarque alors 4 tendances, en probabilité d'apparition :
 
 Le nombre d'erreur augmente vite au début (peu de pixels intervertis) et se tasse très vite au taux d'erreur maximal.
 Cela n'est pas la meilleure évolution souhaitée : la fiabilité du neurone baisse vite, m^me si peu de pixels changent.
+
 2. Évolution "logistique"
 
 ![évolution logistique](https://image.ibb.co/nw3Z46/error_Evolution_Logistic_Digit_4.png)
 
 Au départ, pour un faible nombre de pixels intervertis, l'erreur augmente peu. Par contre, à partir d'un certains seuil, on retrouve l'évolution amortie.
 Ce type de courbe est le meilleur car le plus proche du comportement naturel souhaité.
+
 3. Évolution (quasi-)"linéaire"
 
 ![évolution quasi-linéaire](https://image.ibb.co/jDAQBm/error_Evolution_Linear_Digit_9.png)
 
 Ici, l'erreur évolue proportionnellement au nombre de pixels intervertis.
 Ce type de courbe est aussi un bon exemple de comportement naturellement attendu.
+
 4. Stagnation
 
 ![évolution erreur globale](https://image.ibb.co/btF3xR/error_Evolution_Stagnation_Digit_8.png)
