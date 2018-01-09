@@ -30,4 +30,76 @@ L’inflexion de la courbe peut-être ajustée :
 * A l'inverse, plus elle faible, plus on aura de souplesse pour reconnaitre une image non passée à l'entrainement. Mais à l'inverse, on aura une chance de passer à côté d'une image apprise. Si on pousse le cas à l’extrême, c'est à dire pas d’inflexion, on obtient une droite qui reste à l'horizontal à une hauteur de 1/2. Cela veut dire que qu'elle que soit l'image fournie (apprise ou non), elle aura 1/2 chance d'activer le neurone. Ce comportement est bien sur incohérent et à éviter.
 
 La difficulté consiste donc à trouver une inflexion moyenne qui permet à la fois de rester cohérent sur les images d'entrainement mais aussi de garder une souplesse sur les cas non conformes.
-# Evolution par rapport au 'Perceptron Binaire Déterministe'
+# Analyses des résultats
+Les graphes précédents sur l'évolution de l'apprentissage et la répartition des poids restent valides.
+La nouvelle part d'aléatoire sur l'activation des neurone a tendance à rendre l'apprentissage parfois un peu plus long et à disperser un peu plus les poids.
+Mais ces changements ne sont pas significatifs.
+## Évolution de l'incertitude
+Chaque neurone a maintenant, en plus de son seuil d'activation, une facteur d'incertitude qui lui permet de s'adapter au cas non appris.
+Dans le code implémenté, ce facteur est calculé de façon à ce que le taux d'erreur sur les données d'entrainement soit au alentours de 0.1%. Il y aurait plein d'autres façon de calculer ce facteur, mais cette méthode et simple et donne quelques résultats intéressants.
+
+On peut donc, pour chacun des 10 neurones, afficher son seuil et son incertitude.
+
+![poids et incertitude des neurones](https://image.ibb.co/eijPmm/#1.gif)
+
+Il ne semble pas y avoir de corrélation entre ces 2 données.
+
+Pour en être sur on peut on peut tracer l'évolution de l'incertitude (ordonnée) en fonction du seuil (abscisse) : 
+
+![incertitude en fonction du poids](https://image.ibb.co/eijPmm/#2.gif)
+
+Mais m^me dans ce cas, aucune corrélation de se dégage en les 2 paramètres.
+
+Il semble donc que les poids et l'incertitude d'un neurone soient bien des facteurs indépendants.
+## Évolution des erreurs
+On peut essayer de voir comment le réseau s'adapte aux variations de données.
+Pour cela, on applique la méthode suivante : 
+1. Pour tous les neurone correspondant à 1 chiffre (donc de 0 à 9)
+1. 1. Pour un nombre de pixels NP allant de 0 à la taille de l'image (ici, 6lignes*5colonnes=30pixels)
+1. 1. 1. Exécuter autant de test que voulu (ici 1000 test)
+1. 1. 1. 1. Intervertir un nombre NP de pixels au hasard.
+
+![exemple d'intervertion de pixels](https://image.ibb.co/eijPmm/#2.1.gif)
+
+1. 1. 1. 2. essayer d'activer le neurone courant.
+S'il ne s'active pas, on compte 1 erreur.
+
+Une fois tout ces tests faits, on peut, pour chaque pixels, tracer le nombre d'erreur moyen en fonction du nombre de pixels intervertis.
+On remarque alors 4 tendances, en probabilité d'apparition : 
+1. Évolution "amortie"
+
+![évolution amortie](https://image.ibb.co/eijPmm/#3.gif)
+
+Le nombre d'erreur augmente vite au début (peu de pixels intervertis) et se tasse très vite au taux d'erreur maximal.
+Cela n'est pas la meilleure évolution souhaitée : la fiabilité du neurone baisse vite, m^me si peu de pixels changent.
+2. Évolution "logistique"
+
+![évolution logistique](https://image.ibb.co/eijPmm/#4.gif)
+
+Au départ, pour un faible nombre de pixels intervertis, l'erreur augmente peu. Par contre, à partir d'un certains seuil, on retrouve l'évolution amortie.
+Ce type de courbe est le meilleur car le plus proche du comportement naturel souhaité.
+3. Évolution (quasi-)"linéaire"
+
+![évolution quasi-linéaire](https://image.ibb.co/eijPmm/#5.gif)
+
+Ici, l'erreur évolue proportionnellement au nombre de pixels intervertis.
+Ce type de courbe est aussi un bon exemple de comportement naturellement attendu.
+4. Stagnation
+
+![stagnation](https://image.ibb.co/eijPmm/#6.gif)
+
+Ici, l'erreur se stabilise vers 50% des qu'un faible nombre de neurones est modifié.
+C'est le pire cas possible car alors n'importe quelle image pourrait être vue comme valide, peu importe ce qu'elle contient.
+
+On peut aussi regrouper l'évolution des erreurs de tous les chiffres sur un même graphe.
+
+![évolution erreur globale](https://image.ibb.co/eijPmm/#7.gif)
+
+On remarque que chaque neurone a son propre comportement qui ne dépend pas de celui des autres.
+
+On peut partir d'un seuil d'erreur initial plus élevé (ici ~40%)
+
+![évolution erreur importante](https://image.ibb.co/eijPmm/#8.gif)
+
+On remarque alors que l'erreur augmente plus faiblement avec les pixels intervertis.
+Mais cela n'a pas d’intérêt puisque le taux de reconnaissance reste faible.
